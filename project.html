@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Try and Catch Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        #errorMsg {
+            color: red;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Try and Catch Error Handling</h2>
+    <p>Click the button to create an error.</p>
+    <button onclick="generateError()">Create Error</button>
+    <p id="errorMsg"></p>
+
+    <script>
+        function generateError() {
+            try {
+                let result = num + 10;
+                document.getElementById("errorMsg").innerHTML = "Result: " + result;
+            } catch (err) {
+                document.getElementById("errorMsg").innerHTML = "⚠ Error: " + err.message;
+            }
+        }
+    </script>
+</body>
+
+</html>
